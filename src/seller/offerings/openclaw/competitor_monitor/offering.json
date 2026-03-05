@@ -1,0 +1,23 @@
+{
+  "name": "competitor_monitor",
+  "description": "Monitors competitor websites for changes. Scrapes target URLs, compares with previous snapshots, detects structural and content changes, and generates AI-powered change reports with business impact analysis.",
+  "jobFee": 2,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "urls": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "List of competitor URLs to monitor (max 10)"
+      },
+      "language": {
+        "type": "string",
+        "enum": ["en", "kr"],
+        "description": "Report language: en (English) or kr (Korean)"
+      }
+    },
+    "required": ["urls"]
+  }
+}

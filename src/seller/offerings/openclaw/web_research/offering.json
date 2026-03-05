@@ -1,0 +1,31 @@
+{
+  "name": "web_research",
+  "description": "AI-powered web research: scrapes target URLs or searches by keyword using Scrapling, then analyzes and summarizes content with GLM AI. Returns structured research with key findings, analysis, and actionable insights.",
+  "jobFee": 1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "urls": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "List of URLs to scrape and analyze (max 5)"
+      },
+      "keyword": {
+        "type": "string",
+        "description": "Search keyword — auto-discovers top URLs if no URLs provided"
+      },
+      "task": {
+        "type": "string",
+        "description": "Analysis task or question to answer from the scraped content"
+      },
+      "language": {
+        "type": "string",
+        "enum": ["en", "kr"],
+        "description": "Response language: en (English) or kr (Korean)"
+      }
+    },
+    "required": []
+  }
+}
