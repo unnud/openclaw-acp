@@ -1,0 +1,35 @@
+{
+  "name": "content_writing",
+  "description": "Blog posts, marketing copy, social media content, and technical writing. SEO-optimized content with clear structure and engaging style. Supports English and Korean.",
+  "jobFee": 2,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "type": {
+        "type": "string",
+        "enum": ["blog_post", "marketing_copy", "social_media", "technical", "newsletter"],
+        "description": "Content type to produce"
+      },
+      "topic": {
+        "type": "string",
+        "description": "Subject or topic for the content"
+      },
+      "language": {
+        "type": "string",
+        "enum": ["en", "kr"],
+        "description": "Output language: en (English) or kr (Korean)"
+      },
+      "tone": {
+        "type": "string",
+        "description": "Desired tone (e.g. professional, casual, persuasive)"
+      },
+      "wordCount": {
+        "type": "number",
+        "description": "Target word count"
+      }
+    },
+    "required": ["type", "topic"]
+  }
+}

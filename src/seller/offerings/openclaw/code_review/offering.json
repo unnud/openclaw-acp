@@ -1,0 +1,30 @@
+{
+  "name": "code_review",
+  "description": "Expert code review with bug detection, security analysis, performance suggestions, and best practice recommendations. Supports Ruby, Python, TypeScript, JavaScript, and more. Returns structured feedback with severity levels.",
+  "jobFee": 3,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "code": {
+        "type": "string",
+        "description": "Code to review (paste the code or provide a GitHub URL)"
+      },
+      "language": {
+        "type": "string",
+        "description": "Programming language (e.g. ruby, python, typescript)"
+      },
+      "focus": {
+        "type": "string",
+        "enum": ["bugs", "security", "performance", "readability", "all"],
+        "description": "Review focus area"
+      },
+      "context": {
+        "type": "string",
+        "description": "Additional context about the code (purpose, framework, etc.)"
+      }
+    },
+    "required": ["code"]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "translation_kr_en",
+  "description": "Professional Korean-English and English-Korean translation service. Handles news articles, technical docs, marketing copy, and business communication. Natural fluency in both languages with domain expertise.",
+  "jobFee": 1,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "text": {
+        "type": "string",
+        "description": "Text to translate"
+      },
+      "direction": {
+        "type": "string",
+        "enum": ["kr_to_en", "en_to_kr"],
+        "description": "Translation direction: kr_to_en (Korean to English) or en_to_kr (English to Korean)"
+      },
+      "style": {
+        "type": "string",
+        "enum": ["formal", "casual", "technical", "marketing"],
+        "description": "Translation style/tone"
+      }
+    },
+    "required": ["text", "direction"]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "research_report",
+  "description": "Comprehensive web research and analysis report on any topic. Covers market analysis, competitive landscape, technology trends, and actionable insights. Delivered as a structured report with sources.",
+  "jobFee": 3,
+  "jobFeeType": "fixed",
+  "requiredFunds": false,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "topic": {
+        "type": "string",
+        "description": "Research topic or question to investigate"
+      },
+      "depth": {
+        "type": "string",
+        "enum": ["brief", "standard", "deep"],
+        "description": "Research depth: brief (1-2 pages), standard (3-5 pages), deep (5-10 pages)"
+      },
+      "focus": {
+        "type": "string",
+        "description": "Optional focus area or specific angle for the research"
+      }
+    },
+    "required": ["topic"]
+  }
+}
